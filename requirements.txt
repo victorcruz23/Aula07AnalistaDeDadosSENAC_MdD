@@ -5,3 +5,4 @@ pip install pandas==3.0.3
 pip install python-dateutil==2.9.0.post0
 pip install six==1.17.0
 pip install tzdata==2026.2
+pip install matplotlib

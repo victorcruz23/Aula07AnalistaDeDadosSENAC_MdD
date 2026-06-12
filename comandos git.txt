@@ -1,9 +1,9 @@
-git init 
-git config user.name victorcruz23 
-git config user.email victor.cruz23@gmail.com 
-git remote add origin https://github.com/victorcruz23/Aula07AnalistaDeDadosSENAC_MdD.git
-git branch -M main 
-git status 
-git add . 
-git commit -m "inicializa o repositório" 
-git push origin main 
+git init
+git config user.name victorcruz23
+git config user.email victor.cruz23@gmail.com
+git remote add origin https://github.com/victorcruz23/Aula10AnalistaDeDadosSENAC.git
+git branch -M main
+git status
+git add .
+git commit -m "inicializa o repositório"
+git push origin main
